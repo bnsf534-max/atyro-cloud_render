@@ -1,0 +1,15 @@
+services:
+
+type: web
+name: atyrocloud-mtc-panel
+runtime: docker
+plan: starter
+healthCheckPath: /
+autoDeploy: true
+envVars:
+
+key: PORT
+value: "80"
+
+key: APP_ENV
+value: "production"
